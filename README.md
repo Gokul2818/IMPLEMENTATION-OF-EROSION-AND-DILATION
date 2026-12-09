@@ -58,7 +58,11 @@ Create a structuring element (kernel) of suitable size.
 Compare the original, eroded, and dilated images.
 
 ## Program
-```
+```python
+### EX 9 : IMPLEMENTATION OF EROSION AND DILATION 
+### Name : GOKUL S 
+### Reg No : 212224240045 
+
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -71,14 +75,14 @@ font = cv2.FONT_HERSHEY_SIMPLEX
 cv2.putText(image, 'GOKUL S', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 ```
 
-```
+```python
 # Display the input image
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  # Convert BGR to RGB for displaying
 plt.title("Input Image with Text")
 plt.axis('off')
 ```
 
-```
+```python
 # Create a simple square kernel (3x3)
 kernel = np.ones((3, 3), np.uint8)
 
@@ -92,7 +96,7 @@ plt.axis('off')
 ```
 
 
-```
+```python
 # Apply dilation (expanding effect)
 dilated_image = cv2.dilate(image, kernel, iterations=1)
 
